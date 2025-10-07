@@ -1,0 +1,11 @@
+# Ignore environment files
+.env
+
+# Ignore Python cache and compiled files
+__pycache__/
+*.pyc
+
+# Ignore system or editor-specific files
+.DS_Store
+.vscode/
+.idea/
